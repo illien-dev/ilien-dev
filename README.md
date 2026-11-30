@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="ilien. Building to find out. Developer tools that run on your own machine." src="assets/banner-light.svg" width="100%">
+  <img alt="illien. Building to find out. Developer tools that run on your own machine." src="assets/banner-light.svg" width="100%">
 </picture>
 
-I'm ilien (Jesus Jimenez). For seven years I've built software from the database to the screen someone taps, and lately I build developer tools that run on your own machine and tell you plainly when they fail.
+I'm illien (Jesus Jimenez). For seven years I've built software from the database to the screen someone taps, and lately I build developer tools that run on your own machine and tell you plainly when they fail.
 
 Open to full-time roles and freelance projects, remote from Mexico. I work in English and Spanish, from 6:00 to 23:00 Mexico City time.
 
@@ -39,14 +39,14 @@ Open to full-time roles and freelance projects, remote from Mexico. I work in En
 
 If you're hiring or have a project, write to me.
 
-<a href="mailto:contact@ilien.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><img alt="contact@ilien.dev" src="assets/mail-light.svg" height="36"></picture></a>&nbsp;
+<a href="mailto:contact@illien.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><img alt="contact@illien.dev" src="assets/mail-light.svg" height="36"></picture></a>&nbsp;
 <a href="https://www.linkedin.com/in/jjimenezcmx/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img alt="LinkedIn" src="assets/linkedin-light.svg" height="36"></picture></a>&nbsp;
-<a href="https://ilien.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.svg"><img alt="ilien.dev" src="assets/site-light.svg" height="36"></picture></a>
+<a href="https://illien.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.svg"><img alt="illien.dev" src="assets/site-light.svg" height="36"></picture></a>
 
 <br>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.svg">
-    <img alt="The ilien moth" src="assets/mark-light.svg" width="44">
+    <img alt="The illien moth" src="assets/mark-light.svg" width="44">
   </picture>
 </p>

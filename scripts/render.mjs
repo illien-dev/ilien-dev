@@ -3,7 +3,7 @@
 //
 //   GH_TOKEN=$(gh auth token) node scripts/render.mjs
 //
-// Colours, type and the mark's geometry come from the ilien brand kit
+// Colours, type and the mark's geometry come from the illien brand kit
 // (brand.config.ts). Change them there first, then here.
 
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -13,7 +13,7 @@ const asset = (name) => readFileSync(new URL(`assets/${name}`, here));
 const b64 = (name) => asset(name).toString('base64');
 const out = new URL('../assets/', here);
 
-const LOGIN = process.env.PROFILE_LOGIN || 'ilien-dev';
+const LOGIN = process.env.PROFILE_LOGIN || 'illien-dev';
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
 
 const OR = '#F76B15';
@@ -116,7 +116,7 @@ function banner(t) {
     `<clipPath id="p"><circle cx="754" cy="140" r="84"/></clipPath><image href="${PHOTO}" x="670" y="56" width="168" height="168" clip-path="url(#p)"/>` +
     `<circle class="sp" cx="754" cy="46" r="6" fill="${OR}"/>` +
     `<path d="M0 280.5H${W}" stroke="${t.line}"/><g class="mq">${ticker}</g>`;
-  return frame(W, H, 'ilien. Building to find out. Developer tools that run on your own machine.', t, css, body, { fonts: ['sans'] });
+  return frame(W, H, 'illien. Building to find out. Developer tools that run on your own machine.', t, css, body, { fonts: ['sans'] });
 }
 
 /* ------------------------------------------------------------------- stack */
@@ -271,7 +271,7 @@ function pill(t, name, text) {
 function mark(t) {
   const css = EYES + '@keyframes f{0%,100%{transform:translateY(-4px)}50%{transform:translateY(4px)}}.f{animation:f 2.8s ease-in-out infinite}';
   const body = `<g class="f"><g transform="translate(0 4) scale(.22)"><path fill="${t.fg}" d="${MOTH}"/><g class="e" fill="${OR}"><circle cx="52" cy="88" r="9"/><circle cx="148" cy="88" r="9"/></g></g></g>`;
-  return frame(44, 52, 'The ilien moth', t, css, body, { card: false, fonts: [], rx: 0 });
+  return frame(44, 52, 'The illien moth', t, css, body, { card: false, fonts: [], rx: 0 });
 }
 
 /* -------------------------------------------------------------------- data */
@@ -329,9 +329,9 @@ for (const [name, t] of Object.entries(THEMES)) {
     activity: activity(t, data),
     weeks: weeks(t, data),
     hours: hours(t),
-    mail: pill(t, 'mail', 'contact@ilien.dev'),
+    mail: pill(t, 'mail', 'contact@illien.dev'),
     linkedin: pill(t, 'work', 'LinkedIn'),
-    site: pill(t, 'globe', 'ilien.dev'),
+    site: pill(t, 'globe', 'illien.dev'),
     mark: mark(t),
   };
   for (const [file, svg] of Object.entries(files)) writeFileSync(new URL(`${file}-${name}.svg`, out), svg);
